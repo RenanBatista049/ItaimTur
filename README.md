@@ -3,7 +3,7 @@
 Template moderno e profissional de aplicativo de turismo, desenvolvido em
 Flutter (Material Design 3), pronto para servir de base para um app real.
 
-## ✨ Funcionalidades
+##  Funcionalidades
 
 - **Início**: busca de destinos, banner em destaque, lista horizontal de
   populares e lista vertical de recomendados, com filtro por país.
@@ -14,7 +14,7 @@ Flutter (Material Design 3), pronto para servir de base para um app real.
 - **Perfil**: dados do usuário e configurações (incluindo tema claro/escuro).
 - **Sobre o Aplicativo**: informações gerais do template.
 
-## 🏗️ Arquitetura
+##  Arquitetura
 
 ```
 lib/
@@ -36,7 +36,7 @@ Os dados são mockados em `DestinationService` (12 destinos fictícios),
 simulando uma futura API REST — basta substituir a implementação interna
 para integrar um backend real sem alterar as telas.
 
-## ▶️ Como executar
+##  Como executar
 
 ```bash
 flutter pub get
@@ -45,7 +45,7 @@ flutter run
 
 Requer Flutter na versão estável mais recente (SDK Dart >= 3.4.0).
 
-## 🚀 Possíveis expansões futuras
+##  Possíveis expansões futuras
 
 - Autenticação real (Firebase Auth, backend próprio).
 - Persistência de favoritos (SQLite, Hive ou backend).
