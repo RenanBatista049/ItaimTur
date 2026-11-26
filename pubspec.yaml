@@ -1,0 +1,41 @@
+name: turismo_app
+description: "Aplicativo de turismo moderno desenvolvido em Flutter."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Ícones bonitos do Material Design
+  cupertino_icons: ^1.0.8
+
+  # Gerenciamento de estado
+  provider: ^6.1.2
+
+  # Navegação declarativa
+  go_router: ^14.6.2
+
+  # Cache e carregamento eficiente de imagens de rede
+  cached_network_image: ^3.4.1
+
+  # Animações suaves e declarativas
+  flutter_animate: ^4.5.2
+
+  # Formatação de datas, moedas e números
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Descomente e ajuste caso adicione imagens locais em assets/images
+  # assets:
+  #   - assets/images/
